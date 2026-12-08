@@ -1,7 +1,17 @@
 [
   {
-    "bill_id": "HB1537",
+    "bill_id": "HR488",
     "reason": "placeholder_only",
-    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1537/metadata.json"
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HR488/metadata.json"
+  },
+  {
+    "bill_id": "HR487",
+    "reason": "placeholder_only",
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HR487/metadata.json"
+  },
+  {
+    "bill_id": "HJ318",
+    "reason": "placeholder_only",
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HJ318/metadata.json"
   }
 ]
